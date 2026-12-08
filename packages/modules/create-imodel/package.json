@@ -1,6 +1,6 @@
 {
   "name": "@itwin/create-imodel-react",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "description": "Components to create or update an iModel.",
   "repository": {
     "type": "git",

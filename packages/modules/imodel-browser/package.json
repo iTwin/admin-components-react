@@ -6,7 +6,7 @@
     "url": "https://github.com/iTwin/admin-components-react.git",
     "directory": "packages/modules/imodel-browser"
   },
-  "version": "4.8.0",
+  "version": "4.8.1",
   "main": "cjs/index.js",
   "module": "esm/index.js",
   "types": "cjs/index.d.ts",
