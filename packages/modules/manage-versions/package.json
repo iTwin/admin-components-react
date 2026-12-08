@@ -1,7 +1,11 @@
 {
   "name": "@itwin/manage-versions-react",
   "description": "Components that allow a user to manage Named Versions and Changesets.",
-  "repository": "https://github.com/iTwin/admin-components-react/tree/main/packages/modules/manage-versions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iTwin/admin-components-react.git",
+    "directory": "packages/modules/manage-versions"
+  },
   "version": "2.2.5",
   "main": "cjs/index.js",
   "module": "esm/index.js",
