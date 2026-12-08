@@ -1,7 +1,11 @@
 {
   "name": "@itwin/imodel-browser-react",
   "description": "Components that let the user browse the iModels of a context and select one.",
-  "repository": "https://github.com/iTwin/admin-components-react/tree/main/packages/modules/imodel-browser",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iTwin/admin-components-react.git",
+    "directory": "packages/modules/imodel-browser"
+  },
   "version": "4.8.0",
   "main": "cjs/index.js",
   "module": "esm/index.js",

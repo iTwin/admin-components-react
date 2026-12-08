@@ -2,7 +2,11 @@
   "name": "@itwin/create-imodel-react",
   "version": "2.2.1",
   "description": "Components to create or update an iModel.",
-  "repository": "https://github.com/iTwin/admin-components-react/tree/main/packages/modules/create-imodel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iTwin/admin-components-react.git",
+    "directory": "packages/modules/create-imodel"
+  },
   "author": "Bentley Systems, Inc.",
   "license": "MIT",
   "main": "cjs/index.js",
