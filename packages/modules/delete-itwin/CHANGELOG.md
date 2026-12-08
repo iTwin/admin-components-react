@@ -1,6 +1,13 @@
 # Change Log - @itwin/delete-itwin-react
 
-This log was last generated on Wed, 11 Sep 2024 12:52:00 GMT and should not be manually modified.
+This log was last generated on Tue, 08 Dec 2026 20:12:55 GMT and should not be manually modified.
+
+## 2.0.1
+Tue, 08 Dec 2026 20:12:55 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing
 
 ## 2.0.0
 Wed, 11 Sep 2024 12:52:00 GMT

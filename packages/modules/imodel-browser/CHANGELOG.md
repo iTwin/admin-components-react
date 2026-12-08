@@ -1,6 +1,13 @@
 # Change Log - @itwin/imodel-browser-react
 
-This log was last generated on Fri, 02 Oct 2026 15:18:14 GMT and should not be manually modified.
+This log was last generated on Tue, 08 Dec 2026 20:12:55 GMT and should not be manually modified.
+
+## 4.8.1
+Tue, 08 Dec 2026 20:12:55 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing
 
 ## 4.8.0
 Fri, 02 Oct 2026 15:18:14 GMT

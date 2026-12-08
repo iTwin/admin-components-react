@@ -1,6 +1,13 @@
 # Change Log - @itwin/create-imodel-react
 
-This log was last generated on Thu, 14 Aug 2025 13:33:52 GMT and should not be manually modified.
+This log was last generated on Tue, 08 Dec 2026 20:12:55 GMT and should not be manually modified.
+
+## 2.2.2
+Tue, 08 Dec 2026 20:12:55 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing
 
 ## 2.2.1
 Thu, 14 Aug 2025 13:33:52 GMT

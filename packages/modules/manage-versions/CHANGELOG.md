@@ -1,6 +1,13 @@
 # Change Log - @itwin/manage-versions-react
 
-This log was last generated on Fri, 30 Oct 2026 13:06:27 GMT and should not be manually modified.
+This log was last generated on Tue, 08 Dec 2026 20:12:55 GMT and should not be manually modified.
+
+## 2.2.6
+Tue, 08 Dec 2026 20:12:55 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing
 
 ## 2.2.5
 Fri, 30 Oct 2026 13:06:27 GMT

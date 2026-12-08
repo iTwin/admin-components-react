@@ -1,6 +1,13 @@
 # Change Log - @itwin/delete-imodel-react
 
-This log was last generated on Fri, 25 Apr 2025 06:33:37 GMT and should not be manually modified.
+This log was last generated on Tue, 08 Dec 2026 20:12:55 GMT and should not be manually modified.
+
+## 2.1.1
+Tue, 08 Dec 2026 20:12:55 GMT
+
+### Patches
+
+- Version-only release to configure npm trusted publishing
 
 ## 2.1.0
 Fri, 25 Apr 2025 06:33:37 GMT
